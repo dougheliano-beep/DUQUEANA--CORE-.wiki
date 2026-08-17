@@ -82,7 +82,7 @@ Duqueana Core aborda este mismo desafío desde un paradigma distinto:
 - **Requisito:** Licencias mínimas de 17 caracteres (estándar `MREI-TEST-KEY-12345`)
 - **Validador:** Inyección externa obligatoria para tiers Pro/Enterprise
 
----
+
 
 ## 🚀 Estado del Proyecto
 
@@ -91,12 +91,9 @@ Duqueana Core aborda este mismo desafío desde un paradigma distinto:
 **Repositorio:** [DUQUEANA--CORE- en GitHub](https://github.com/dougheliano-beep/DUQUEANA--CORE-)  
 **Licencia:** CC-BY-NC-ND 4.0
 
-### Próximos Módulos (v3.0):
+#Próximos Módulos (v3.0):
 - 🔬 **DoulitaBio:** Simulación bioquímica avanzada
-- 🔐 **DoulitaCipher:** Criptografía post-cuántica iterativa
-- 🌐 **DoulitaMesh:** Red P2P distribuida con incentivos tokenizados
 
----
 
-*"La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
+"La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
 — Douglas Helvesio Urbina Duque
