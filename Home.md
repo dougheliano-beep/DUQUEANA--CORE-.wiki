@@ -96,4 +96,4 @@ Duqueana Core aborda este mismo desafío desde un paradigma distinto:
 
 
 "La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
-— Douglas Helvesio Urbina Duque
+— Douglas Helvesio Urbina Duque 
