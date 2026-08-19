@@ -128,6 +128,13 @@ El módulo `P53_MREI_Sim` opera bajo el modelo de **caja negra académica**: la 
 **DOI:** `10.5281/zenodo.21988399` | **Licencia:** CC-BY-NC-ND 4.0
 
 --- [[Simulación Post-Clásica de p53 (TP53)]]
+---
+
+## 4. Caso de Estudio: p53 (TP53)
+
+✅ Módulo `P53_MREI_Sim` publicado · DOI: [10.5281/zenodo.21988399](https://zenodo.org/records/21988399)
+
+---
 
 
 "La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
