@@ -134,6 +134,30 @@ El módulo `P53_MREI_Sim` opera bajo el modelo de **caja negra académica**: la 
 
 ✅ Módulo `P53_MREI_Sim` publicado · DOI: [10.5281/zenodo.21988399](https://zenodo.org/records/21988399)
 
+---# Duqueana Core · Framework Post-Clásico MREI
+
+> **"La eficiencia radical no requiere infraestructura de élite. Requiere una nueva geometría de la información."**
+
+---
+
+## 🚀 Demo Interactiva · Simulación p53 (TP53)
+
+**🌐 Prueba el simulador en vivo:** [ovq4vc2nsoh6o.space.minimax.io](https://ovq4vc2nsoh6o.space.minimax.io/)
+
+✅ **Interfaz visual** con hotspots oncológicos (R175, G245, R248, R273, R282)  
+✅ **Código replicable** listo para copiar y ejecutar  
+✅ **Métricas en tiempo real**: 65-81% reducción de RAM  
+✅ **Validación académica**: DOI 10.5281/zenodo.21988399  
+
+---
+
+## 📚 Documentación Completa
+
+- 📄 **Paper Zenodo**: [DOI 10.5281/zenodo.21988399](https://zenodo.org/records/21988399)
+- 📖 **Wiki Técnica**: [Duqueana Core Wiki](https://github.com/dougheliano-beep/DUQUEANA--CORE-/wiki)
+-  **Módulo p53**: [P53_MREI_Sim.js](./P53_MREI_Sim.js)
+- 👤 **ORCID**: [0009-0005-1230-7549](https://orcid.org/0009-0005-1230-7549)
+
 ---
 
 
