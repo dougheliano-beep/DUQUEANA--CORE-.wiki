@@ -93,6 +93,7 @@ Duqueana Core aborda este mismo desafío desde un paradigma distinto:
 
 #Próximos Módulos (v3.0):
 - 🔬 **DoulitaBio:** Simulación bioquímica avanzada
+- [[Simulación Post-Clásica de p53 (TP53)]]
 
 
 "La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
