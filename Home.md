@@ -7,7 +7,6 @@ Duqueana Core: La Era de la Computación Post-Clásica
 
 
 
-Visión General
 
 Duqueana Core es un framework de software ""post-clásico"" diseñado para romper las barreras de la computación tradicional. Basado en el **MREI (Método de Resolución Exacta Iterada)** y la unidad atómica de memoria **Doulita (128 bytes)**, logra optimizaciones de RAM entre **15% y 81%** sin requerir hardware especializado.
 
@@ -158,8 +157,25 @@ El módulo `P53_MREI_Sim` opera bajo el modelo de **caja negra académica**: la 
 -  **Módulo p53**: [P53_MREI_Sim.js](./P53_MREI_Sim.js)
 - 👤 **ORCID**: [0009-0005-1230-7549](https://orcid.org/0009-0005-1230-7549)
 
----
+
 
 
 "La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
 — Douglas Helvesio Urbina Duque 
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Duqueana Core",
+  "version": "1.0.0",
+  "author": {
+    "@type": "Person",
+    "givenName": "Douglas Helvesio",
+    "familyName": "Urbina Duque",
+    "identifier": "https://orcid.org/0009-0005-1230-7549"
+  },
+  "identifier": "https://doi.org/10.5281/zenodo.22758330",
+  "codeRepository": "https://github.com/dougheliano-beep/DUQUEANA--CORE-",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "datePublished": "2026-09-01",
+  "keywords": ["Duqueana Core","MREI","Post-Classical Computing","Sustainable AI"]
+}
