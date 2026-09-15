@@ -162,6 +162,7 @@ El módulo `P53_MREI_Sim` opera bajo el modelo de **caja negra académica**: la 
 
 "La eficiencia radical no requiere infraestructura de élite. Requiere un framework iterativo optimizado."*  
 — Douglas Helvesio Urbina Duque 
+
 {
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
